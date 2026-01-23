@@ -1,3 +1,3 @@
-export const getHealth =(id:string) => {
-    return {status : "okeyyyy",id}
+export const getHealth =(id: string | string[]) => {
+    return {status : "okeyyyy", id}
 }
