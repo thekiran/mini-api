@@ -8,3 +8,5 @@ router.get("/health", healthCheck);//
 router.get("/users", getUser);//{}
 
 
+router.get("/users/:id", getUser);
+//{id : "1234"}

@@ -1,3 +1,3 @@
-export const getUserById = () => {
-    return { status: "ok" }; 
+export const getUserById = (id: string) => {
+    return { status: "ok", id }; 
 };
