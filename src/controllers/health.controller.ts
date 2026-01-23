@@ -1,7 +1,11 @@
 import { Request, Response } from "express";
 
+import { getHealth } from "../repositories/health.repository";
+import { getHealthService } from "../services/health.service";
+
 export const healthCheck = (req: Request, res: Response) => {
-  res.json({ message: "Welcome to the API", success: true, data: { status: "ok" } });
-  res.status(200);
-  res.end();    
+  const data = getHealthService
+  return res.status(200).json({
+    massage: "hello world"
+  })
 };
