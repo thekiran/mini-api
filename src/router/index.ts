@@ -1,13 +1,11 @@
 import { Router } from "express";
-import { getUser } from "../controllers/user.controller";
 import { healthCheck } from "../controllers/health.controller";
+import { listUsers } from "../controllers/user.controller";
 
 export const router = Router();
 
 router.get("/health", healthCheck);//
-router.get("/users", getUser);//{}
-
-
-router.get("/users/:id", getUser);
+router.get("/users", listUsers);//{}
+router.get("/users/:id", listUsers);
 //{id : "1234"}
 //
